@@ -1,0 +1,11 @@
+student_id,age,study_hours,attendance_percent,category,grade,exam_date,feedback
+S001,18,2.5,82,Science,72,2026-10-01,Good effort
+S002,19,4.0,91,Commerce,88,2026-10-01,Very good
+S003,18,1.0,65,Arts,54,2026-10-02,Needs practice
+S004,20,3.5,88,Science,81,2026-10-02,Consistent work
+S005,19,5.0,96,Commerce,93,2026-10-03,Excellent
+S006,18,2.0,76,Arts,67,2026-10-03,Can improve
+S007,21,3.0,84,Science,78,2026-10-04,Good progress
+S008,20,4.5,94,Commerce,90,2026-10-04,Very good
+S009,19,1.5,70,Arts,61,2026-10-05,More revision needed
+S010,18,3.0,86,Science,75,2026-10-05,Good effort
